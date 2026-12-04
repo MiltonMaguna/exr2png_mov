@@ -9,7 +9,7 @@ A small Windows desktop tool to turn image sequences into review files:
 
 It is **portable**: nothing gets installed. Python, Qt, OpenImageIO, ffmpeg and the OCIO configs all ship inside the folder.
 
-![EXR2PNG_MOV window](docs/screenshot.png)
+![EXR2PNG_MOV window](screenshot.png)
 
 ## What it can do
 
@@ -28,7 +28,7 @@ It is **portable**: nothing gets installed. Python, Qt, OpenImageIO, ffmpeg and 
 
 ## Install
 
-1. Go to the **[Releases](../../releases)** page and download `EXR2PNG_MOV_vX.Y.Z_win64.zip`.
+1. Go to the **[Releases](https://github.com/MiltonMaguna/exr2png_mov/releases/tag/v1.3.1)** page and download `EXR2PNG_MOV_vX.Y.Z_win64.zip`.
 2. Unzip it anywhere (for example, on your Desktop).
 3. Double-click **`EXR2PNG_MOV.bat`**.
    - You can also drag folders, EXRs or PNGs onto the `.bat`.
